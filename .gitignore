@@ -1,0 +1,16 @@
+# تجاهل مجلدات النود في أي مكان داخل المشروع
+node_modules/
+**/node_modules/
+
+# تجاهل ملفات السجلات والأخطاء
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# تجاهل ملفات البيئة الحساسة
+.env
+.env.local
+
+# تجاهل مجلدات بناء المشروع (اختياري حسب حاجتك)
+dist/
+build/
